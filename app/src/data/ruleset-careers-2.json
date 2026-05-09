@@ -1,0 +1,230 @@
+[
+  {
+    "id": "scout",
+    "name": "Scout",
+    "namePt": "Batedor",
+    "qualification": { "attribute": "int", "target": 5 },
+    "assignments": [
+      { "id": "exploration", "namePt": "Explorador", "survival": { "attribute": "end", "target": 7 }, "advancement": { "attribute": "edu", "target": 7 } },
+      { "id": "survey", "namePt": "Inspetor", "survival": { "attribute": "end", "target": 6 }, "advancement": { "attribute": "int", "target": 8 } },
+      { "id": "courier", "namePt": "Mensageiro", "survival": { "attribute": "end", "target": 5 }, "advancement": { "attribute": "edu", "target": 9 } }
+    ],
+    "skillTables": {
+      "personal": ["str", "dex", "end", "int", "edu", "jackOfAllTrades"],
+      "service": ["pilot", "survival", "mechanic", "astrogation", "vaccSuit", "gunCombat"],
+      "advanced": ["medic", "language", "seafarer", "explosives", "science", "jackOfAllTrades"],
+      "specialist": {
+        "exploration": ["electronics", "pilot", "engineer", "science", "stealth", "recon"],
+        "survey": ["electronics", "persuade", "pilot", "navigation", "diplomat", "streetwise"],
+        "courier": ["electronics", "flyer", "pilot", "engineer", "athletics", "astrogation"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "", "bonus": [] },
+        { "rank": 1, "title": "Batedor", "bonus": [{ "type": "skill", "id": "vaccSuit", "level": 1 }] },
+        { "rank": 2, "title": "", "bonus": [] },
+        { "rank": 3, "title": "Batedor Sênior", "bonus": [{ "type": "skill", "id": "pilot", "level": 1 }] },
+        { "rank": 4, "title": "", "bonus": [] },
+        { "rank": 5, "title": "", "bonus": [] },
+        { "rank": 6, "title": "", "bonus": [] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [20000, 20000, 30000, 30000, 50000, 50000, 50000],
+      "benefits": ["ShipShare:1", "int", "edu", "Equipment:Weapon", "Equipment:Weapon", "Ship:ScoutShip", "Ship:ScoutShip"]
+    },
+    "mishaps": {
+      "1": "Severely Injured.",
+      "2": "Fadiga do Vazio.",
+      "3": "Falha Crítica de Motor.",
+      "4": "Incidente de Primeiro Contato.",
+      "5": "Anomalia Espacial.",
+      "6": "Ferido."
+    },
+    "events": {
+      "2": "Desastre de Exploração.",
+      "3": "Emboscada Hostil.",
+      "4": "Levantamento Alienígena.",
+      "5": "Mapeamento Exemplar.",
+      "6": "Maratona de Saltos.",
+      "7": "Evento de Vida.",
+      "8": "Intercâmbio Xenológico.",
+      "9": "Primeiros Socorros em Desastre.",
+      "10": "Vanguarda do Espaço Cartografado.",
+      "11": "Correio Classe-X.",
+      "12": "Descoberta Histórica."
+    }
+  },
+  {
+    "id": "citizen",
+    "name": "Citizen",
+    "namePt": "Cidadão",
+    "qualification": { "attribute": "edu", "target": 5 },
+    "assignments": [
+      { "id": "colonist", "namePt": "Colono", "survival": { "attribute": "int", "target": 7 }, "advancement": { "attribute": "end", "target": 5 } },
+      { "id": "corporate", "namePt": "Executivo", "survival": { "attribute": "soc", "target": 6 }, "advancement": { "attribute": "int", "target": 6 } },
+      { "id": "worker", "namePt": "Trabalhador", "survival": { "attribute": "end", "target": 4 }, "advancement": { "attribute": "edu", "target": 8 } }
+    ],
+    "skillTables": {
+      "personal": ["str", "dex", "end", "int", "edu", "soc"],
+      "service": ["drive", "science", "profession", "electronics", "art", "carouse"],
+      "advanced": ["advocate", "diplomat", "medic", "investigate", "admin", "science"],
+      "specialist": {
+        "colonist": ["animals", "athletics", "jackOfAllTrades", "drive", "survival", "recon"],
+        "corporate": ["advocate", "jackOfAllTrades", "broker", "electronics", "diplomat", "leadership"],
+        "worker": ["drive", "electronics", "engineer", "profession", "science", "science"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "", "bonus": [] },
+        { "rank": 1, "title": "", "bonus": [] },
+        { "rank": 2, "title": "Gerente / Técnico", "bonus": [{ "type": "skill", "id": "admin", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "profession", "level": 1, "assignment": "worker" }] },
+        { "rank": 3, "title": "", "bonus": [] },
+        { "rank": 4, "title": "Gerente Sênior / Artesão", "bonus": [{ "type": "skill", "id": "advocate", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "mechanic", "level": 1, "assignment": "worker" }] },
+        { "rank": 5, "title": "", "bonus": [] },
+        { "rank": 6, "title": "Diretor / Técnico Mestre", "bonus": [{ "type": "attribute", "id": "soc", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "engineer", "level": 1, "assignment": "worker" }] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [1000, 5000, 10000, 10000, 10000, 50000, 100000],
+      "benefits": ["ShipShare:1", "Ally:1", "int", "Equipment:Weapon", "edu", "ShipShare:2", "TASMembership"]
+    },
+    "mishaps": {
+      "1": "Severely Injured.",
+      "2": "Guerra de Facções/Sindicatos.",
+      "3": "Colapso Mercantil.",
+      "4": "Auditoria Planetária.",
+      "5": "Insurreição Planetária.",
+      "6": "Ferido."
+    },
+    "events": {
+      "2": "Desastre Financeiro.",
+      "3": "Levante Político.",
+      "4": "Especialista em Frota.",
+      "5": "Prosperidade Corporativa.",
+      "6": "Certificação Técnica.",
+      "7": "Evento de Vida.",
+      "8": "Informação Privilegiada.",
+      "9": "Inovação de Processo.",
+      "10": "Transição para Dados.",
+      "11": "Patrocínio Executivo.",
+      "12": "Aquisição Hostil."
+    }
+  },
+  {
+    "id": "drifter",
+    "name": "Drifter",
+    "namePt": "Errante",
+    "qualification": { "attribute": "none", "target": 0 },
+    "assignments": [
+      { "id": "wanderer", "namePt": "Andarilho", "survival": { "attribute": "end", "target": 7 }, "advancement": { "attribute": "int", "target": 7 } },
+      { "id": "barbarian", "namePt": "Bárbaro", "survival": { "attribute": "end", "target": 7 }, "advancement": { "attribute": "str", "target": 7 } },
+      { "id": "scavenger", "namePt": "Sucateiro", "survival": { "attribute": "dex", "target": 7 }, "advancement": { "attribute": "end", "target": 7 } }
+    ],
+    "skillTables": {
+      "personal": ["str", "dex", "end", "int", "edu", "jackOfAllTrades"],
+      "service": ["athletics", "melee", "recon", "streetwise", "stealth", "survival"],
+      "advanced": ["medic", "navigation", "engineer", "pilot", "science", "jackOfAllTrades"],
+      "specialist": {
+        "wanderer": ["drive", "deception", "recon", "stealth", "streetwise", "survival"],
+        "barbarian": ["animals", "carouse", "melee", "stealth", "seafarer", "survival"],
+        "scavenger": ["pilot", "mechanic", "astrogation", "vaccSuit", "profession", "gunCombat"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "", "bonus": [] },
+        { "rank": 1, "title": "", "bonus": [{ "type": "skill", "id": "survival", "level": 1 }] },
+        { "rank": 2, "title": "", "bonus": [] },
+        { "rank": 3, "title": "", "bonus": [{ "type": "skill", "id": "melee", "level": 1 }] },
+        { "rank": 4, "title": "", "bonus": [] },
+        { "rank": 5, "title": "", "bonus": [{ "type": "skill", "id": "leadership", "level": 1 }] },
+        { "rank": 6, "title": "", "bonus": [] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [0, 0, 1000, 2000, 3000, 4000, 8000],
+      "benefits": ["Contact:1", "Equipment:Weapon", "Ally:1", "Equipment:Weapon", "edu", "ShipShare:1", "ShipShare:2"]
+    },
+    "mishaps": { "1": "__TODO__", "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__" },
+    "events": { "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__", "7": "Evento de Vida.", "8": "__TODO__", "9": "__TODO__", "10": "__TODO__", "11": "__TODO__", "12": "__TODO__" }
+  },
+  {
+    "id": "army",
+    "name": "Army",
+    "namePt": "Exército",
+    "qualification": { "attribute": "end", "target": 5 },
+    "assignments": [
+      { "id": "cavalry", "namePt": "Cavalaria", "survival": { "attribute": "dex", "target": 7 }, "advancement": { "attribute": "int", "target": 5 } },
+      { "id": "infantry", "namePt": "Infantaria", "survival": { "attribute": "str", "target": 6 }, "advancement": { "attribute": "edu", "target": 6 } },
+      { "id": "support", "namePt": "Suporte", "survival": { "attribute": "end", "target": 5 }, "advancement": { "attribute": "edu", "target": 7 } }
+    ],
+    "skillTables": {
+      "personal": ["str", "dex", "end", "gambler", "edu", "melee"],
+      "service": ["drive", "athletics", "gunCombat", "recon", "melee", "heavyWeapons"],
+      "advanced": ["medic", "tactics", "electronics", "navigation", "engineer", "explosives"],
+      "specialist": {
+        "cavalry": ["mechanic", "drive", "flyer", "recon", "heavyWeapons", "electronics"],
+        "infantry": ["gunCombat", "melee", "heavyWeapons", "stealth", "athletics", "recon"],
+        "support": ["mechanic", "drive", "profession", "explosives", "electronics", "medic"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "Soldado", "bonus": [{ "type": "skill", "id": "gunCombat", "level": 1 }] },
+        { "rank": 1, "title": "Anspeçada", "bonus": [{ "type": "skill", "id": "recon", "level": 1 }] },
+        { "rank": 2, "title": "Cabo", "bonus": [] },
+        { "rank": 3, "title": "2º Sargento", "bonus": [{ "type": "skill", "id": "leadership", "level": 1 }] },
+        { "rank": 4, "title": "1º Sargento", "bonus": [] },
+        { "rank": 5, "title": "Sargento de Artilharia", "bonus": [] },
+        { "rank": 6, "title": "Sargento-mor", "bonus": [{ "type": "attribute", "id": "soc", "level": 1 }] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [2000, 5000, 10000, 10000, 10000, 20000, 30000],
+      "benefits": ["Equipment:Weapon", "Equipment:Armor", "int", "edu", "Equipment:Weapon", "Equipment:Armor", "soc"]
+    },
+    "mishaps": { "1": "__TODO__", "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__" },
+    "events": { "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__", "7": "Evento de Vida.", "8": "__TODO__", "9": "__TODO__", "10": "__TODO__", "11": "__TODO__", "12": "__TODO__" }
+  },
+  {
+    "id": "marine",
+    "name": "Marine",
+    "namePt": "Fuzileiro",
+    "qualification": { "attribute": "end", "target": 6 },
+    "assignments": [
+      { "id": "support", "namePt": "Apoio", "survival": { "attribute": "end", "target": 5 }, "advancement": { "attribute": "edu", "target": 7 } },
+      { "id": "star_marine", "namePt": "Fuzileiro Estelar", "survival": { "attribute": "end", "target": 6 }, "advancement": { "attribute": "edu", "target": 6 } },
+      { "id": "ground_assault", "namePt": "Tropa Terrestre", "survival": { "attribute": "end", "target": 7 }, "advancement": { "attribute": "edu", "target": 5 } }
+    ],
+    "skillTables": {
+      "personal": ["str", "dex", "end", "gambler", "athletics", "melee"],
+      "service": ["athletics", "vaccSuit", "tactics", "gunCombat", "melee", "heavyWeapons"],
+      "advanced": ["medic", "tactics", "electronics", "navigation", "engineer", "explosives"],
+      "specialist": {
+        "support": ["__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__"],
+        "star_marine": ["__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__"],
+        "ground_assault": ["__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__", "__TODO__"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "Fuzileiro", "bonus": [{ "type": "skill", "id": "gunCombat", "level": 1 }] },
+        { "rank": 1, "title": "Anspeçada", "bonus": [{ "type": "skill", "id": "melee", "level": 1 }] },
+        { "rank": 2, "title": "Cabo", "bonus": [] },
+        { "rank": 3, "title": "Segundo-sargento", "bonus": [{ "type": "skill", "id": "leadership", "level": 1 }] },
+        { "rank": 4, "title": "Primeiro-sargento", "bonus": [] },
+        { "rank": 5, "title": "Sargento de Artilharia", "bonus": [{ "type": "attribute", "id": "end", "level": 1 }] },
+        { "rank": 6, "title": "Sargento-mor", "bonus": [{ "type": "attribute", "id": "soc", "level": 1 }] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [2000, 5000, 5000, 10000, 20000, 30000, 40000],
+      "benefits": ["Equipment:Armor", "int", "edu", "Equipment:Weapon", "TASMembership", "Equipment:Armor", "soc"]
+    },
+    "mishaps": { "1": "__TODO__", "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__" },
+    "events": { "2": "__TODO__", "3": "__TODO__", "4": "__TODO__", "5": "__TODO__", "6": "__TODO__", "7": "Evento de Vida.", "8": "__TODO__", "9": "__TODO__", "10": "__TODO__", "11": "__TODO__", "12": "__TODO__" }
+  }
+]

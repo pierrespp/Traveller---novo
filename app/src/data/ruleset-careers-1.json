@@ -1,0 +1,116 @@
+[
+  {
+    "id": "scholar",
+    "name": "Scholar",
+    "namePt": "Acadêmico",
+    "qualification": { "attribute": "int", "target": 6 },
+    "assignments": [
+      { "id": "scientist", "namePt": "Cientista", "survival": { "attribute": "edu", "target": 4 }, "advancement": { "attribute": "int", "target": 8 } },
+      { "id": "physician", "namePt": "Médico", "survival": { "attribute": "edu", "target": 4 }, "advancement": { "attribute": "edu", "target": 8 } },
+      { "id": "researcher", "namePt": "Pesquisador de Campo", "survival": { "attribute": "end", "target": 6 }, "advancement": { "attribute": "int", "target": 6 } }
+    ],
+    "skillTables": {
+      "personal": ["int", "edu", "soc", "dex", "end", "language"],
+      "service": ["drive|flyer", "electronics", "diplomat", "medic", "investigate", "science"],
+      "advanced": ["art", "advocate", "electronics", "language", "engineer", "science"],
+      "specialist": {
+        "scientist": ["admin", "engineer", "science", "science", "electronics", "science"],
+        "physician": ["medic", "electronics", "investigate", "medic", "persuade", "science"],
+        "researcher": ["electronics", "vaccSuit", "navigation", "survival", "investigate", "science"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "", "bonus": [] },
+        { "rank": 1, "title": "", "bonus": [{ "type": "skill", "id": "science", "level": 1, "assignment": "scientist" }, { "type": "skill", "id": "medic", "level": 1, "assignment": "physician" }, { "type": "skill", "id": "science", "level": 1, "assignment": "researcher" }] },
+        { "rank": 2, "title": "", "bonus": [{ "type": "skill", "id": "electronics", "specialty": "Computadores", "level": 1, "assignment": "scientist" }, { "type": "skill", "id": "investigate", "level": 1, "assignment": "physician" }, { "type": "skill", "id": "electronics", "specialty": "Computadores", "level": 1, "assignment": "researcher" }] },
+        { "rank": 3, "title": "", "bonus": [] },
+        { "rank": 4, "title": "", "bonus": [] },
+        { "rank": 5, "title": "", "bonus": [] },
+        { "rank": 6, "title": "", "bonus": [{ "type": "skill", "id": "science", "level": 2, "assignment": "scientist" }, { "type": "skill", "id": "science", "level": 2, "assignment": "physician" }, { "type": "skill", "id": "science", "level": 2, "assignment": "researcher" }] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [5000, 10000, 20000, 30000, 40000, 60000, 100000],
+      "benefits": ["int", "edu", "ShipShare:2", "soc", "Equipment:Scientific", "Ship:LabShip:25", "Ship:LabShip:25"]
+    },
+    "mishaps": {
+      "1": "Lesão Severa. Role duas vezes em Ferimentos, mantenha o menor.",
+      "2": "Desastre Público. Role Ferimentos duas vezes e ganhe Rival.",
+      "3": "Censura Governamental. Aumente Ciência em 1 e ganhe Inimigo. Não perde a carreira.",
+      "4": "Isolamento em Expedição. Ganhe Sobrevivência 1 ou Atletismo 1.",
+      "5": "Sabotagem. Desistir ou Recomeçar (perde benefícios do termo, mas não é expulso).",
+      "6": "Plágio de Pesquisa. Ganhe um Rival. Não perde a carreira."
+    },
+    "events": {
+      "2": "Desastre Aleatório. Role Incidentes (sem expulsão).",
+      "3": "Proposta Antiética. Aceitar: +1 roll Benefícios, +2 skills Ciência, +D3 Inimigos.",
+      "4": "Projeto Sigiloso. Ganhe Medicina 1, Ciência 1, Engenharia 1, Eletrônicos 1 ou Investigação 1.",
+      "5": "Reconhecimento. MD+1 em futura jogada de Benefícios.",
+      "6": "Bolsa de Estudos. EDU 8+ garante perícia em nível 1.",
+      "7": "Evento de Vida. Role na tabela global.",
+      "8": "Dilema da Trapaça. Teste Subterfúgio/Admin 8+.",
+      "9": "Avanço Paradigmático. MD+2 na próxima progressão.",
+      "10": "Emaranhado Burocrático. Ganhe Admin 1, Advocacia 1, Persuasão 1 ou Diplomacia 1.",
+      "11": "Tutela Excepcional. Aliado + Ciência +1 ou MD+4 na progressão.",
+      "12": "Descoberta Genial. Promoção automática."
+    }
+  },
+  {
+    "id": "agent",
+    "name": "Agent",
+    "namePt": "Agente",
+    "qualification": { "attribute": "int", "target": 6 },
+    "assignments": [
+      { "id": "corporate", "namePt": "Corporativo", "survival": { "attribute": "int", "target": 5 }, "advancement": { "attribute": "int", "target": 7 } },
+      { "id": "intelligence", "namePt": "Inteligência", "survival": { "attribute": "int", "target": 7 }, "advancement": { "attribute": "int", "target": 5 } },
+      { "id": "law_enforcement", "namePt": "Polícia", "survival": { "attribute": "end", "target": 6 }, "advancement": { "attribute": "int", "target": 6 } }
+    ],
+    "skillTables": {
+      "personal": ["gunCombat", "dex", "end", "melee", "int", "athletics"],
+      "service": ["streetwise", "drive", "investigate", "flyer", "recon", "gunCombat"],
+      "advanced": ["advocate", "language", "explosives", "medic", "vaccSuit", "electronics"],
+      "specialist": {
+        "corporate": ["investigate", "electronics", "stealth", "carouse", "deception", "streetwise"],
+        "intelligence": ["investigate", "recon", "electronics", "stealth", "persuade", "deception"],
+        "law_enforcement": ["investigate", "recon", "streetwise", "stealth", "melee", "advocate"]
+      }
+    },
+    "ranks": {
+      "enlisted": [
+        { "rank": 0, "title": "Recruta", "bonus": [] },
+        { "rank": 1, "title": "Cabo", "bonus": [{ "type": "skill", "id": "streetwise", "level": 1, "assignment": "law_enforcement" }, { "type": "skill", "id": "deception", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "deception", "level": 1, "assignment": "intelligence" }] },
+        { "rank": 2, "title": "Sargento", "bonus": [{ "type": "skill", "id": "investigate", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "investigate", "level": 1, "assignment": "intelligence" }] },
+        { "rank": 3, "title": "Detetive", "bonus": [{ "type": "skill", "id": "investigate", "level": 1, "assignment": "law_enforcement" }] },
+        { "rank": 4, "title": "Tenente / Agente Especial", "bonus": [{ "type": "skill", "id": "admin", "level": 1, "assignment": "law_enforcement" }, { "type": "skill", "id": "gunCombat", "level": 1, "assignment": "corporate" }, { "type": "skill", "id": "gunCombat", "level": 1, "assignment": "intelligence" }] },
+        { "rank": 5, "title": "Chefe / Diretor Assistente", "bonus": [] },
+        { "rank": 6, "title": "Comissário / Diretor", "bonus": [{ "type": "attribute", "id": "soc", "level": 1, "assignment": "law_enforcement" }] }
+      ]
+    },
+    "musteringOut": {
+      "cash": [1000, 2000, 5000, 7500, 10000, 25000, 50000],
+      "benefits": ["Equipment:Scientific", "int", "ShipShare:1", "Equipment:Weapon", "Equipment:Implant", "Equipment:Implant", "TASMembership"]
+    },
+    "mishaps": {
+      "1": "Severely Injured.",
+      "2": "Deal: Refuse - gain Enemy + skill level; Accept - leave",
+      "3": "Investigate fails: Advocate 8+ to keep benefits",
+      "4": "Secret: gain Enemy + Deception 1",
+      "5": "Mixed life: roll Injury for Ally/Family",
+      "6": "Injured."
+    },
+    "events": {
+      "2": "Desastre Operacional.",
+      "3": "Operação de Risco.",
+      "4": "Condecoração.",
+      "5": "Rede de Informantes.",
+      "6": "Especialização Tática.",
+      "7": "Evento de Vida.",
+      "8": "Infiltração Profunda.",
+      "9": "Distinção Operacional.",
+      "10": "Treinamento Motorizado.",
+      "11": "Parceria com Sênior.",
+      "12": "Desmantelamento de Conspiração."
+    }
+  }
+]

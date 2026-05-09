@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "system": "MgT2e",
+    "version": "1.0",
+    "locale": "pt-BR"
+  },
+  "characteristics": [
+    { "id": "str", "name": "Strength", "namePt": "Força", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "dex", "name": "Dexterity", "namePt": "Destreza", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "end", "name": "Endurance", "namePt": "Resistência", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "int", "name": "Intellect", "namePt": "Intelecto", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "edu", "name": "Education", "namePt": "Educação", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "soc", "name": "Social Standing", "namePt": "Status Social", "generation": "2d6", "min": 1, "max": 15 },
+    { "id": "psi", "name": "Psionic Strength", "namePt": "Força Psiônica", "generation": "2d6 - terms", "min": 0, "max": 15 }
+  ],
+  "dmTable": [
+    { "min": 0, "max": 0, "dm": -3 },
+    { "min": 1, "max": 2, "dm": -2 },
+    { "min": 3, "max": 5, "dm": -1 },
+    { "min": 6, "max": 8, "dm": 0 },
+    { "min": 9, "max": 11, "dm": 1 },
+    { "min": 12, "max": 14, "dm": 2 },
+    { "min": 15, "max": 99, "dm": 3 }
+  ],
+  "skills": [
+    { "id": "admin", "namePt": "Administração", "specialties": [] },
+    { "id": "advocate", "namePt": "Advocacia", "specialties": [] },
+    { "id": "animals", "namePt": "Animais", "specialties": ["Adestramento", "Manuseio", "Veterinária"] },
+    { "id": "athletics", "namePt": "Atletismo", "specialties": ["Destreza", "Força", "Resistência"] },
+    { "id": "art", "namePt": "Arte", "specialties": ["Escrita", "Holografia", "Instrumento", "Mídia Visual", "Performance"] },
+    { "id": "astrogation", "namePt": "Astronavegação", "specialties": [] },
+    { "id": "broker", "namePt": "Intermediação", "specialties": [] },
+    { "id": "carouse", "namePt": "Socialização", "specialties": [] },
+    { "id": "deception", "namePt": "Subterfúgio", "specialties": [] },
+    { "id": "diplomat", "namePt": "Diplomacia", "specialties": [] },
+    { "id": "drive", "namePt": "Direção", "specialties": ["Aerodeslizadores", "Caminhante", "Esteiras", "Perfuradores", "Rodas"] },
+    { "id": "electronics", "namePt": "Eletrônicos", "specialties": ["Comunicações", "Computadores", "Operações Remotas", "Sensores"] },
+    { "id": "engineer", "namePt": "Engenharia", "specialties": ["Energia", "Motor-M", "Motor-S", "Suporte de Vida"] },
+    { "id": "explosives", "namePt": "Explosivos", "specialties": [] },
+    { "id": "flyer", "namePt": "Aviação", "specialties": ["Asas", "Dirigíveis", "Gravíticos", "Ornitóptero", "Rotor"] },
+    { "id": "gambler", "namePt": "Apostas", "specialties": [] },
+    { "id": "gunner", "namePt": "Artilharia de Nave", "specialties": ["Capital", "Ortilharia", "Tela", "Torre de Tiro"] },
+    { "id": "gunCombat", "namePt": "Armas de Disparo", "specialties": ["Arcaicas", "Energia", "Projéteis"] },
+    { "id": "heavyWeapons", "namePt": "Armas Pesadas", "specialties": ["Artilharia", "Portáteis", "Veiculares"] },
+    { "id": "investigate", "namePt": "Investigação", "specialties": [] },
+    { "id": "jackOfAllTrades", "namePt": "Polivalência", "specialties": [] },
+    { "id": "language", "namePt": "Idiomas", "specialties": ["Galanglic", "Gvegh", "Oynprith", "Trokh", "Vilani", "Zdetl"] },
+    { "id": "leadership", "namePt": "Liderança", "specialties": [] },
+    { "id": "mechanic", "namePt": "Mecânica", "specialties": [] },
+    { "id": "medic", "namePt": "Medicina", "specialties": [] },
+    { "id": "melee", "namePt": "Corpo a Corpo", "specialties": ["Contusão", "Desarmado", "Lâminas", "Naturais"] },
+    { "id": "navigation", "namePt": "Navegação", "specialties": [] },
+    { "id": "persuade", "namePt": "Persuasão", "specialties": [] },
+    { "id": "pilot", "namePt": "Pilotagem", "specialties": ["Naves pequenas", "Espaçonaves", "Naves capitais"] },
+    { "id": "profession", "namePt": "Profissão", "specialties": ["Agrimensor", "Artesão", "Biológicos", "Cinturaneiro", "Colono", "Construção", "Engenharia Civil", "Explorador", "Fazendeiro", "Guia", "Hidropônicos", "Investidor", "Maquinista", "Marinheiro", "Metalúrgico", "Mineiro", "Navegador", "Polímeros", "Técnico"] },
+    { "id": "recon", "namePt": "Reconhecimento", "specialties": [] },
+    { "id": "science", "namePt": "Ciência", "specialties": ["Arqueologia", "Astronomia", "Biologia", "Cibernética", "Climatologia", "Cosmologia", "Economia", "Filosofia", "Física", "Genética", "Glaciologia", "História", "Linguística", "Oceanografia", "Planetologia", "Psicologia", "Psionicologia", "Química", "Robótica", "Sofontologia", "Xenologia"] },
+    { "id": "seafarer", "namePt": "Náutica", "specialties": ["Embarcações Oceânicas", "Pessoal", "Vela", "Submarinos"] },
+    { "id": "stealth", "namePt": "Furtividade", "specialties": [] },
+    { "id": "steward", "namePt": "Hospitalidade", "specialties": [] },
+    { "id": "streetwise", "namePt": "Traquejo de Rua", "specialties": [] },
+    { "id": "survival", "namePt": "Sobrevivência", "specialties": [] },
+    { "id": "tactics", "namePt": "Táticas", "specialties": ["Militares", "Navais"] },
+    { "id": "vaccSuit", "namePt": "Trajes de Proteção", "specialties": [] }
+  ],
+  "tables": {
+    "draft": {
+      "1": "navy", "2": "army", "3": "marine", "4": "merchant", "5": "scout", "6": "agent"
+    },
+    "injuries": {
+      "1": "Quase Morreu", "2": "Gravemente Ferido", "3": "Perda de Olho/Membro", "4": "Cicatrizes", "5": "Ferido", "6": "Ferimentos Leves"
+    },
+    "aging": [
+      { "min": -99, "max": -6, "effects": ["Reduzir 3 físicos em 2", "Reduzir 1 mental em 1 (Crise de Envelhecimento)"] },
+      { "min": -5, "max": -5, "effects": ["Reduzir 3 físicos em 2"] },
+      { "min": -4, "max": -4, "effects": ["Reduzir 2 físicos em 2", "Reduzir 1 físico em 1"] },
+      { "min": -3, "max": -3, "effects": ["Reduzir 1 físico em 2", "Reduzir 2 físicos em 1"] },
+      { "min": -2, "max": -2, "effects": ["Reduzir 3 físicos em 1"] },
+      { "min": -1, "max": -1, "effects": ["Reduzir 2 físicos em 1"] },
+      { "min": 0, "max": 0, "effects": ["Reduzir 1 físico em 1"] },
+      { "min": 1, "max": 99, "effects": [] }
+    ],
+    "lifeEvents": {
+      "2": "Doença/Lesão. Role na tabela de Ferimentos.",
+      "3": "Nascimento/Morte. Envolvimento familiar.",
+      "4": "Fim de Relacionamento. Ganha Inimigo ou Rival.",
+      "5": "Relação Aprimorada. Ganha um Aliado.",
+      "6": "Novo Relacionamento. Ganha um Aliado.",
+      "7": "Novo Contato. Ganha um Contato.",
+      "8": "Traição. Um Aliado ou Contato converte-se em Rival ou Inimigo.",
+      "9": "Viagem. Recebe DM+2 na próxima rolagem de Qualificação.",
+      "10": "Sorte. Ganha DM+2 em uma rolagem de Benefícios (Mustering Out) futura.",
+      "11": "Crime. Envolvimento com a lei.",
+      "12": "Evento Estranho. (Psiônico, Alienígena, Amnésia, etc)"
+    }
+  },
+  "careers": []
+}

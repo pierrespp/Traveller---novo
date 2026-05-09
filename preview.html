@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview - Traveller MgT2e Redesign</title>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* New Traveller Theme */
+    :root {
+      --color-primary: #1a3a52;
+      --color-primary-light: #2a5a7f;
+      --color-primary-lighter: #3d7aa5;
+      --color-accent: #d4a574;
+      --color-accent-dark: #b8885c;
+      --color-text: #f5f5f5;
+      --color-text-muted: #b0b0b0;
+      --color-bg-base: #0f1419;
+      --color-bg-card: #17212a;
+      --color-border: #2a3a4a;
+      --color-success: #7cb342;
+      --color-warning: #ffa726;
+      --color-danger: #ef5350;
+      
+      --font-serif: 'Crimson Text', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, sans-serif;
+      
+      --space-sm: 8px;
+      --space-md: 12px;
+      --space-lg: 16px;
+      --space-xl: 24px;
+      
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--color-bg-base);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-serif);
+      color: var(--color-text);
+    }
+
+    h1 { font-size: 2.5rem; margin-bottom: var(--space-lg); }
+    h2 { font-size: 1.5rem; margin-bottom: var(--space-md); }
+    h3 { font-size: 1.125rem; margin-bottom: var(--space-sm); }
+
+    /* Layout */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--space-xl);
+    }
+
+    .header {
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: var(--space-lg);
+      margin-bottom: var(--space-xl);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h1 {
+      margin: 0;
+    }
+
+    .header h1 .accent {
+      color: var(--color-accent);
+    }
+
+    .btn {
+      background: var(--color-accent);
+      color: var(--color-primary);
+      border: none;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: var(--font-sans);
+    }
+
+    .btn:hover {
+      background: var(--color-accent-dark);
+    }
+
+    .section-title {
+      margin-bottom: var(--space-lg);
+      color: var(--color-text);
+    }
+
+    .section-subtitle {
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-xl);
+      font-size: 0.875rem;
+    }
+
+    /* Character Grid */
+    .character-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: var(--space-lg);
+      margin-bottom: var(--space-xl);
+    }
+
+    .character-card {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-lg);
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .character-card:hover {
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 1px var(--color-accent);
+    }
+
+    .character-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--space-md);
+    }
+
+    .character-card h3 {
+      margin: 0;
+      font-size: 1.125rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--color-border);
+    }
+
+    .badge-info {
+      background: rgba(58, 130, 246, 0.1);
+      border-color: var(--color-primary-light);
+      color: #60a5fa;
+    }
+
+    .badge-success {
+      background: rgba(124, 179, 66, 0.1);
+      border-color: var(--color-success);
+      color: #9ccc65;
+    }
+
+    .character-card-meta {
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+    }
+
+    .character-card-meta div {
+      margin-bottom: 4px;
+    }
+
+    /* Character Sheet */
+    .sheet-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: var(--space-xl);
+    }
+
+    .card {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      margin-bottom: var(--space-md);
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: var(--space-sm);
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid rgba(42, 58, 74, 0.5);
+    }
+
+    .stat-row:last-child {
+      border-bottom: none;
+    }
+
+    .stat-label {
+      text-transform: uppercase;
+      font-weight: 600;
+      width: 3rem;
+      font-size: 0.875rem;
+    }
+
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-accent);
+    }
+
+    .stat-dm {
+      min-width: 3rem;
+      text-align: center;
+      padding: 4px 8px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+    }
+
+    .dm-positive {
+      background: rgba(124, 179, 66, 0.1);
+      color: #9ccc65;
+    }
+
+    .dm-neutral {
+      background: rgba(58, 130, 246, 0.1);
+      color: #60a5fa;
+    }
+
+    .dm-negative {
+      background: rgba(239, 83, 80, 0.1);
+      color: #ef9a9a;
+    }
+
+    .skill-row {
+      display: flex;
+      justify-content: space-between;
+      background: var(--color-bg-base);
+      padding: var(--space-sm);
+      margin-bottom: var(--space-sm);
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+    }
+
+    .skill-name {
+      flex: 1;
+    }
+
+    .skill-level {
+      font-weight: bold;
+      color: var(--color-accent);
+      min-width: 2rem;
+      text-align: right;
+    }
+
+    .header-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: var(--space-xl);
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: var(--space-lg);
+    }
+
+    .header-meta-left h2 {
+      margin: 0;
+      color: var(--color-accent);
+    }
+
+    .header-meta-left .meta-text {
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+      font-family: var(--font-sans);
+      margin-top: 4px;
+    }
+
+    .header-meta-right {
+      text-align: right;
+    }
+
+    .credits-display {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--color-success);
+    }
+
+    .credits-label {
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+      margin-top: 4px;
+    }
+
+    /* Comparison */
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      margin-top: var(--space-2xl);
+    }
+
+    .comparison-section {
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-lg);
+    }
+
+    .comparison-section h3 {
+      color: var(--color-accent);
+      margin-bottom: var(--space-md);
+    }
+
+    .comparison-list {
+      list-style: none;
+      font-size: 0.875rem;
+    }
+
+    .comparison-list li {
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid rgba(42, 58, 74, 0.5);
+    }
+
+    .comparison-list li:last-child {
+      border-bottom: none;
+    }
+
+    .old {
+      color: #ef5350;
+    }
+
+    .new {
+      color: #7cb342;
+    }
+
+    @media (max-width: 768px) {
+      .sheet-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+
+      h1 { font-size: 1.75rem; }
+      h2 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HOME PAGE PREVIEW -->
+    <div class="header">
+      <h1>Traveller <span class="accent">MgT2e</span></h1>
+      <button class="btn">+ Novo Viajante</button>
+    </div>
+
+    <h2 class="section-title">Terminais de Viajantes</h2>
+    <p class="section-subtitle">Selecione um viajante existente ou inicie uma nova simulação de vida.</p>
+
+    <div class="character-grid">
+      <div class="character-card">
+        <div class="character-card-header">
+          <h3>Theron Vale</h3>
+          <span class="badge badge-success">Ativo</span>
+        </div>
+        <div class="character-card-meta">
+          <div>Espécie: Humano</div>
+          <div>Termos Servidos: 3</div>
+          <div style="margin-top: 8px; font-family: monospace; font-size: 0.75rem;">
+            ID: a4b2c1f9 | Atualizado: 09/05/2026
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <div class="character-card-header">
+          <h3>Keza Moran</h3>
+          <span class="badge badge-info">Criação</span>
+        </div>
+        <div class="character-card-meta">
+          <div>Espécie: Aslan</div>
+          <div>Termos Servidos: 1</div>
+          <div style="margin-top: 8px; font-family: monospace; font-size: 0.75rem;">
+            ID: d7e3f2a0 | Atualizado: 08/05/2026
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <div class="character-card-header">
+          <h3>Captain Nova</h3>
+          <span class="badge badge-success">Ativo</span>
+        </div>
+        <div class="character-card-meta">
+          <div>Espécie: Humano</div>
+          <div>Termos Servidos: 5</div>
+          <div style="margin-top: 8px; font-family: monospace; font-size: 0.75rem;">
+            ID: b1c9d4e2 | Atualizado: 07/05/2026
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHARACTER SHEET PREVIEW -->
+    <hr style="border: none; border-top: 1px solid var(--color-border); margin: var(--space-2xl) 0;">
+
+    <h2 style="margin-top: var(--space-2xl); margin-bottom: var(--space-lg);">Exemplo de Ficha - Theron Vale</h2>
+
+    <div class="header-meta">
+      <div class="header-meta-left">
+        <h2>Theron Vale</h2>
+        <div class="meta-text">Humano | Masculino | Idade: 38 | Termos: 3</div>
+      </div>
+      <div class="header-meta-right">
+        <div class="credits-display">Cr$ 450.000</div>
+        <div class="credits-label">Pensões: Cr$ 8.000 | Dívidas: Cr$ 0</div>
+      </div>
+    </div>
+
+    <div class="sheet-grid">
+      <!-- Sidebar -->
+      <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+        <div class="card">
+          <h3>Características</h3>
+          <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+            <div class="stat-row">
+              <div class="stat-label">STR</div>
+              <div class="stat-value">11</div>
+              <div class="stat-dm dm-positive">+1</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label">DEX</div>
+              <div class="stat-value">10</div>
+              <div class="stat-dm dm-neutral">+0</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label">END</div>
+              <div class="stat-value">12</div>
+              <div class="stat-dm dm-positive">+1</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label">INT</div>
+              <div class="stat-value">9</div>
+              <div class="stat-dm dm-neutral">+0</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label">EDU</div>
+              <div class="stat-value">10</div>
+              <div class="stat-dm dm-neutral">+0</div>
+            </div>
+            <div class="stat-row">
+              <div class="stat-label">SOC</div>
+              <div class="stat-value">8</div>
+              <div class="stat-dm dm-negative">-1</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Perícias Principais</h3>
+          <div class="skill-row">
+            <div class="skill-name">Pilotagem (Nave)</div>
+            <div class="skill-level">2</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name">Armas de Fogo</div>
+            <div class="skill-level">1</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name">Navegação</div>
+            <div class="skill-level">1</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name">Tática Naval</div>
+            <div class="skill-level">1</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-name">Eletrônicos</div>
+            <div class="skill-level">1</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="card">
+        <h3>Histórico de Serviço</h3>
+        <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <div style="background: var(--color-bg-base); padding: var(--space-lg); border-radius: var(--radius-sm); border-left: 4px solid var(--color-accent);">
+            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-sm);">
+              <h4 style="margin: 0;">Termo 1: Marinha Estelar</h4>
+              <span class="badge badge-info">Rank O1</span>
+            </div>
+            <div style="font-size: 0.875rem; margin-bottom: var(--space-sm);">
+              <strong style="color: var(--color-text-muted);">Evento:</strong> Promovido a Oficial em sua primeira tentativa. Adquiriu valiosas conexões.
+            </div>
+          </div>
+
+          <div style="background: var(--color-bg-base); padding: var(--space-lg); border-radius: var(--radius-sm); border-left: 4px solid var(--color-accent);">
+            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-sm);">
+              <h4 style="margin: 0;">Termo 2: Marinha Estelar</h4>
+              <span class="badge badge-info">Rank O2</span>
+            </div>
+            <div style="font-size: 0.875rem;">
+              <strong style="color: var(--color-text-muted);">Evento:</strong> Missão bem-sucedida. Progrediu na carreira.
+            </div>
+          </div>
+
+          <div style="background: var(--color-bg-base); padding: var(--space-lg); border-radius: var(--radius-sm); border-left: 4px solid var(--color-accent);">
+            <div style="display: flex; justify-content: space-between; margin-bottom: var(--space-sm);">
+              <h4 style="margin: 0;">Termo 3: Explorador Scout</h4>
+              <span class="badge badge-info">Rank 1</span>
+            </div>
+            <div style="font-size: 0.875rem;">
+              <strong style="color: var(--color-text-muted);">Evento:</strong> Descoberta de artefato antigo. Contato com civilização pré-espacial.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPARISON -->
+    <h2 style="margin-top: var(--space-2xl); margin-bottom: var(--space-lg);">Mudanças Aplicadas</h2>
+
+    <div class="comparison">
+      <div class="comparison-section">
+        <h3>❌ Antes (Sci-Fi Terminal)</h3>
+        <ul class="comparison-list">
+          <li><span class="old">Azul genérico #3b82f6</span></li>
+          <li><span class="old">Gradientes sci-fi glowy</span></li>
+          <li><span class="old">Monospace em headings</span></li>
+          <li><span class="old">Estilos inline espalhados</span></li>
+          <li><span class="old">Sem identidade RPG</span></li>
+          <li><span class="old">Terminal futurista impessoal</span></li>
+          <li><span class="old">Box-shadow com glow azul</span></li>
+        </ul>
+      </div>
+
+      <div class="comparison-section">
+        <h3>✅ Depois (Traveller Autêntico)</h3>
+        <ul class="comparison-list">
+          <li><span class="new">Azul náutico #1a3a52 + ouro #d4a574</span></li>
+          <li><span class="new">Background limpo e profissional</span></li>
+          <li><span class="new">Serif clássico (Crimson) em títulos</span></li>
+          <li><span class="new">Sistema de componentes reutilizáveis</span></li>
+          <li><span class="new">Identidade Traveller RPG forte</span></li>
+          <li><span class="new">Ficha de personagem autêntica</span></li>
+          <li><span class="new">Shadows sutis, sem glow</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Design System Preview -->
+    <div style="margin-top: var(--space-2xl);">
+      <h2 style="margin-bottom: var(--space-lg);">Sistema de Design</h2>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-lg);">
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 60px; background: var(--color-primary); border-radius: var(--radius-sm); margin-bottom: var(--space-sm);"></div>
+          <div style="font-size: 0.875rem; color: var(--color-text-muted);">Primary<br>#1a3a52</div>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 60px; background: var(--color-accent); border-radius: var(--radius-sm); margin-bottom: var(--space-sm);"></div>
+          <div style="font-size: 0.875rem; color: var(--color-text-muted);">Accent<br>#d4a574</div>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 60px; background: var(--color-success); border-radius: var(--radius-sm); margin-bottom: var(--space-sm);"></div>
+          <div style="font-size: 0.875rem; color: var(--color-text-muted);">Success<br>#7cb342</div>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 60px; background: var(--color-danger); border-radius: var(--radius-sm); margin-bottom: var(--space-sm);"></div>
+          <div style="font-size: 0.875rem; color: var(--color-text-muted);">Danger<br>#ef5350</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: var(--space-xl); padding: var(--space-lg); background: var(--color-bg-card); border-radius: var(--radius-md); border: 1px solid var(--color-border); text-align: center; color: var(--color-text-muted);">
+      <p>Preview do novo design system para Traveller MgT2e</p>
+      <p style="font-size: 0.875rem; margin-top: var(--space-sm);">Fontes: Crimson Text (títulos) + Inter (corpo)</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,3003 @@
+{
+  "meta": {
+    "system": "MgT2e",
+    "version": "1.0",
+    "locale": "pt-BR"
+  },
+  "characteristics": [
+    {
+      "id": "str",
+      "name": "Strength",
+      "namePt": "Força",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "dex",
+      "name": "Dexterity",
+      "namePt": "Destreza",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "end",
+      "name": "Endurance",
+      "namePt": "Resistência",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "int",
+      "name": "Intellect",
+      "namePt": "Intelecto",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "edu",
+      "name": "Education",
+      "namePt": "Educação",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "soc",
+      "name": "Social Standing",
+      "namePt": "Status Social",
+      "generation": "2d6",
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": "psi",
+      "name": "Psionic Strength",
+      "namePt": "Força Psiônica",
+      "generation": "2d6 - terms",
+      "min": 0,
+      "max": 15
+    }
+  ],
+  "dmTable": [
+    {
+      "min": 0,
+      "max": 0,
+      "dm": -3
+    },
+    {
+      "min": 1,
+      "max": 2,
+      "dm": -2
+    },
+    {
+      "min": 3,
+      "max": 5,
+      "dm": -1
+    },
+    {
+      "min": 6,
+      "max": 8,
+      "dm": 0
+    },
+    {
+      "min": 9,
+      "max": 11,
+      "dm": 1
+    },
+    {
+      "min": 12,
+      "max": 14,
+      "dm": 2
+    },
+    {
+      "min": 15,
+      "max": 99,
+      "dm": 3
+    }
+  ],
+  "skills": [
+    {
+      "id": "admin",
+      "namePt": "Administração",
+      "specialties": []
+    },
+    {
+      "id": "advocate",
+      "namePt": "Advocacia",
+      "specialties": []
+    },
+    {
+      "id": "animals",
+      "namePt": "Animais",
+      "specialties": [
+        "Adestramento",
+        "Manuseio",
+        "Veterinária"
+      ]
+    },
+    {
+      "id": "athletics",
+      "namePt": "Atletismo",
+      "specialties": [
+        "Destreza",
+        "Força",
+        "Resistência"
+      ]
+    },
+    {
+      "id": "art",
+      "namePt": "Arte",
+      "specialties": [
+        "Escrita",
+        "Holografia",
+        "Instrumento",
+        "Mídia Visual",
+        "Performance"
+      ]
+    },
+    {
+      "id": "astrogation",
+      "namePt": "Astronavegação",
+      "specialties": []
+    },
+    {
+      "id": "broker",
+      "namePt": "Intermediação",
+      "specialties": []
+    },
+    {
+      "id": "carouse",
+      "namePt": "Socialização",
+      "specialties": []
+    },
+    {
+      "id": "deception",
+      "namePt": "Subterfúgio",
+      "specialties": []
+    },
+    {
+      "id": "diplomat",
+      "namePt": "Diplomacia",
+      "specialties": []
+    },
+    {
+      "id": "drive",
+      "namePt": "Direção",
+      "specialties": [
+        "Aerodeslizadores",
+        "Caminhante",
+        "Esteiras",
+        "Perfuradores",
+        "Rodas"
+      ]
+    },
+    {
+      "id": "electronics",
+      "namePt": "Eletrônicos",
+      "specialties": [
+        "Comunicações",
+        "Computadores",
+        "Operações Remotas",
+        "Sensores"
+      ]
+    },
+    {
+      "id": "engineer",
+      "namePt": "Engenharia",
+      "specialties": [
+        "Energia",
+        "Motor-M",
+        "Motor-S",
+        "Suporte de Vida"
+      ]
+    },
+    {
+      "id": "explosives",
+      "namePt": "Explosivos",
+      "specialties": []
+    },
+    {
+      "id": "flyer",
+      "namePt": "Aviação",
+      "specialties": [
+        "Asas",
+        "Dirigíveis",
+        "Gravíticos",
+        "Ornitóptero",
+        "Rotor"
+      ]
+    },
+    {
+      "id": "gambler",
+      "namePt": "Apostas",
+      "specialties": []
+    },
+    {
+      "id": "gunner",
+      "namePt": "Artilharia de Nave",
+      "specialties": [
+        "Capital",
+        "Ortilharia",
+        "Tela",
+        "Torre de Tiro"
+      ]
+    },
+    {
+      "id": "gunCombat",
+      "namePt": "Armas de Disparo",
+      "specialties": [
+        "Arcaicas",
+        "Energia",
+        "Projéteis"
+      ]
+    },
+    {
+      "id": "heavyWeapons",
+      "namePt": "Armas Pesadas",
+      "specialties": [
+        "Artilharia",
+        "Portáteis",
+        "Veiculares"
+      ]
+    },
+    {
+      "id": "investigate",
+      "namePt": "Investigação",
+      "specialties": []
+    },
+    {
+      "id": "jackOfAllTrades",
+      "namePt": "Polivalência",
+      "specialties": []
+    },
+    {
+      "id": "language",
+      "namePt": "Idiomas",
+      "specialties": [
+        "Galanglic",
+        "Gvegh",
+        "Oynprith",
+        "Trokh",
+        "Vilani",
+        "Zdetl"
+      ]
+    },
+    {
+      "id": "leadership",
+      "namePt": "Liderança",
+      "specialties": []
+    },
+    {
+      "id": "mechanic",
+      "namePt": "Mecânica",
+      "specialties": []
+    },
+    {
+      "id": "medic",
+      "namePt": "Medicina",
+      "specialties": []
+    },
+    {
+      "id": "melee",
+      "namePt": "Corpo a Corpo",
+      "specialties": [
+        "Contusão",
+        "Desarmado",
+        "Lâminas",
+        "Naturais"
+      ]
+    },
+    {
+      "id": "navigation",
+      "namePt": "Navegação",
+      "specialties": []
+    },
+    {
+      "id": "persuade",
+      "namePt": "Persuasão",
+      "specialties": []
+    },
+    {
+      "id": "pilot",
+      "namePt": "Pilotagem",
+      "specialties": [
+        "Naves pequenas",
+        "Espaçonaves",
+        "Naves capitais"
+      ]
+    },
+    {
+      "id": "profession",
+      "namePt": "Profissão",
+      "specialties": [
+        "Agrimensor",
+        "Artesão",
+        "Biológicos",
+        "Cinturaneiro",
+        "Colono",
+        "Construção",
+        "Engenharia Civil",
+        "Explorador",
+        "Fazendeiro",
+        "Guia",
+        "Hidropônicos",
+        "Investidor",
+        "Maquinista",
+        "Marinheiro",
+        "Metalúrgico",
+        "Mineiro",
+        "Navegador",
+        "Polímeros",
+        "Técnico"
+      ]
+    },
+    {
+      "id": "recon",
+      "namePt": "Reconhecimento",
+      "specialties": []
+    },
+    {
+      "id": "science",
+      "namePt": "Ciência",
+      "specialties": [
+        "Arqueologia",
+        "Astronomia",
+        "Biologia",
+        "Cibernética",
+        "Climatologia",
+        "Cosmologia",
+        "Economia",
+        "Filosofia",
+        "Física",
+        "Genética",
+        "Glaciologia",
+        "História",
+        "Linguística",
+        "Oceanografia",
+        "Planetologia",
+        "Psicologia",
+        "Psionicologia",
+        "Química",
+        "Robótica",
+        "Sofontologia",
+        "Xenologia"
+      ]
+    },
+    {
+      "id": "seafarer",
+      "namePt": "Náutica",
+      "specialties": [
+        "Embarcações Oceânicas",
+        "Pessoal",
+        "Vela",
+        "Submarinos"
+      ]
+    },
+    {
+      "id": "stealth",
+      "namePt": "Furtividade",
+      "specialties": []
+    },
+    {
+      "id": "steward",
+      "namePt": "Hospitalidade",
+      "specialties": []
+    },
+    {
+      "id": "streetwise",
+      "namePt": "Traquejo de Rua",
+      "specialties": []
+    },
+    {
+      "id": "survival",
+      "namePt": "Sobrevivência",
+      "specialties": []
+    },
+    {
+      "id": "tactics",
+      "namePt": "Táticas",
+      "specialties": [
+        "Militares",
+        "Navais"
+      ]
+    },
+    {
+      "id": "vaccSuit",
+      "namePt": "Trajes de Proteção",
+      "specialties": []
+    }
+  ],
+  "tables": {
+    "draft": {
+      "1": "navy",
+      "2": "army",
+      "3": "marine",
+      "4": "merchant",
+      "5": "scout",
+      "6": "agent"
+    },
+    "injuries": {
+      "1": "Quase Morreu",
+      "2": "Gravemente Ferido",
+      "3": "Perda de Olho/Membro",
+      "4": "Cicatrizes",
+      "5": "Ferido",
+      "6": "Ferimentos Leves"
+    },
+    "aging": [
+      {
+        "min": -99,
+        "max": -6,
+        "effects": [
+          "Reduzir 3 físicos em 2",
+          "Reduzir 1 mental em 1 (Crise de Envelhecimento)"
+        ]
+      },
+      {
+        "min": -5,
+        "max": -5,
+        "effects": [
+          "Reduzir 3 físicos em 2"
+        ]
+      },
+      {
+        "min": -4,
+        "max": -4,
+        "effects": [
+          "Reduzir 2 físicos em 2",
+          "Reduzir 1 físico em 1"
+        ]
+      },
+      {
+        "min": -3,
+        "max": -3,
+        "effects": [
+          "Reduzir 1 físico em 2",
+          "Reduzir 2 físicos em 1"
+        ]
+      },
+      {
+        "min": -2,
+        "max": -2,
+        "effects": [
+          "Reduzir 3 físicos em 1"
+        ]
+      },
+      {
+        "min": -1,
+        "max": -1,
+        "effects": [
+          "Reduzir 2 físicos em 1"
+        ]
+      },
+      {
+        "min": 0,
+        "max": 0,
+        "effects": [
+          "Reduzir 1 físico em 1"
+        ]
+      },
+      {
+        "min": 1,
+        "max": 99,
+        "effects": []
+      }
+    ],
+    "lifeEvents": {
+      "2": "Doença/Lesão. Role na tabela de Ferimentos.",
+      "3": "Nascimento/Morte. Envolvimento familiar.",
+      "4": "Fim de Relacionamento. Ganha Inimigo ou Rival.",
+      "5": "Relação Aprimorada. Ganha um Aliado.",
+      "6": "Novo Relacionamento. Ganha um Aliado.",
+      "7": "Novo Contato. Ganha um Contato.",
+      "8": "Traição. Um Aliado ou Contato converte-se em Rival ou Inimigo.",
+      "9": "Viagem. Recebe DM+2 na próxima rolagem de Qualificação.",
+      "10": "Sorte. Ganha DM+2 em uma rolagem de Benefícios (Mustering Out) futura.",
+      "11": "Crime. Envolvimento com a lei.",
+      "12": "Evento Estranho. (Psiônico, Alienígena, Amnésia, etc)"
+    }
+  },
+  "careers": [
+    {
+      "id": "scholar",
+      "name": "Scholar",
+      "namePt": "Acadêmico",
+      "qualification": {
+        "attribute": "int",
+        "target": 6
+      },
+      "assignments": [
+        {
+          "id": "scientist",
+          "namePt": "Cientista",
+          "survival": {
+            "attribute": "edu",
+            "target": 4
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 8
+          }
+        },
+        {
+          "id": "physician",
+          "namePt": "Médico",
+          "survival": {
+            "attribute": "edu",
+            "target": 4
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 8
+          }
+        },
+        {
+          "id": "researcher",
+          "namePt": "Pesquisador de Campo",
+          "survival": {
+            "attribute": "end",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "int",
+          "edu",
+          "soc",
+          "dex",
+          "end",
+          "language"
+        ],
+        "service": [
+          "drive|flyer",
+          "electronics",
+          "diplomat",
+          "medic",
+          "investigate",
+          "science"
+        ],
+        "advanced": [
+          "art",
+          "advocate",
+          "electronics",
+          "language",
+          "engineer",
+          "science"
+        ],
+        "specialist": {
+          "scientist": [
+            "admin",
+            "engineer",
+            "science",
+            "science",
+            "electronics",
+            "science"
+          ],
+          "physician": [
+            "medic",
+            "electronics",
+            "investigate",
+            "medic",
+            "persuade",
+            "science"
+          ],
+          "researcher": [
+            "electronics",
+            "vaccSuit",
+            "navigation",
+            "survival",
+            "investigate",
+            "science"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "science",
+                "level": 1,
+                "assignment": "scientist"
+              },
+              {
+                "type": "skill",
+                "id": "medic",
+                "level": 1,
+                "assignment": "physician"
+              },
+              {
+                "type": "skill",
+                "id": "science",
+                "level": 1,
+                "assignment": "researcher"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "electronics",
+                "specialty": "Computadores",
+                "level": 1,
+                "assignment": "scientist"
+              },
+              {
+                "type": "skill",
+                "id": "investigate",
+                "level": 1,
+                "assignment": "physician"
+              },
+              {
+                "type": "skill",
+                "id": "electronics",
+                "specialty": "Computadores",
+                "level": 1,
+                "assignment": "researcher"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 4,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "science",
+                "level": 2,
+                "assignment": "scientist"
+              },
+              {
+                "type": "skill",
+                "id": "science",
+                "level": 2,
+                "assignment": "physician"
+              },
+              {
+                "type": "skill",
+                "id": "science",
+                "level": 2,
+                "assignment": "researcher"
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          5000,
+          10000,
+          20000,
+          30000,
+          40000,
+          60000,
+          100000
+        ],
+        "benefits": [
+          "int",
+          "edu",
+          "ShipShare:2",
+          "soc",
+          "Equipment:Scientific",
+          "Ship:LabShip:25",
+          "Ship:LabShip:25"
+        ]
+      },
+      "mishaps": {
+        "1": "Lesão Severa. Role duas vezes em Ferimentos, mantenha o menor.",
+        "2": "Desastre Público. Role Ferimentos duas vezes e ganhe Rival.",
+        "3": "Censura Governamental. Aumente Ciência em 1 e ganhe Inimigo. Não perde a carreira.",
+        "4": "Isolamento em Expedição. Ganhe Sobrevivência 1 ou Atletismo 1.",
+        "5": "Sabotagem. Desistir ou Recomeçar (perde benefícios do termo, mas não é expulso).",
+        "6": "Plágio de Pesquisa. Ganhe um Rival. Não perde a carreira."
+      },
+      "events": {
+        "2": "Desastre Aleatório. Role Incidentes (sem expulsão).",
+        "3": "Proposta Antiética. Aceitar: +1 roll Benefícios, +2 skills Ciência, +D3 Inimigos.",
+        "4": "Projeto Sigiloso. Ganhe Medicina 1, Ciência 1, Engenharia 1, Eletrônicos 1 ou Investigação 1.",
+        "5": "Reconhecimento. MD+1 em futura jogada de Benefícios.",
+        "6": "Bolsa de Estudos. EDU 8+ garante perícia em nível 1.",
+        "7": "Evento de Vida. Role na tabela global.",
+        "8": "Dilema da Trapaça. Teste Subterfúgio/Admin 8+.",
+        "9": "Avanço Paradigmático. MD+2 na próxima progressão.",
+        "10": "Emaranhado Burocrático. Ganhe Admin 1, Advocacia 1, Persuasão 1 ou Diplomacia 1.",
+        "11": "Tutela Excepcional. Aliado + Ciência +1 ou MD+4 na progressão.",
+        "12": "Descoberta Genial. Promoção automática."
+      }
+    },
+    {
+      "id": "agent",
+      "name": "Agent",
+      "namePt": "Agente",
+      "qualification": {
+        "attribute": "int",
+        "target": 6
+      },
+      "assignments": [
+        {
+          "id": "corporate",
+          "namePt": "Corporativo",
+          "survival": {
+            "attribute": "int",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 7
+          }
+        },
+        {
+          "id": "intelligence",
+          "namePt": "Inteligência",
+          "survival": {
+            "attribute": "int",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 5
+          }
+        },
+        {
+          "id": "law_enforcement",
+          "namePt": "Polícia",
+          "survival": {
+            "attribute": "end",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "gunCombat",
+          "dex",
+          "end",
+          "melee",
+          "int",
+          "athletics"
+        ],
+        "service": [
+          "streetwise",
+          "drive",
+          "investigate",
+          "flyer",
+          "recon",
+          "gunCombat"
+        ],
+        "advanced": [
+          "advocate",
+          "language",
+          "explosives",
+          "medic",
+          "vaccSuit",
+          "electronics"
+        ],
+        "specialist": {
+          "corporate": [
+            "investigate",
+            "electronics",
+            "stealth",
+            "carouse",
+            "deception",
+            "streetwise"
+          ],
+          "intelligence": [
+            "investigate",
+            "recon",
+            "electronics",
+            "stealth",
+            "persuade",
+            "deception"
+          ],
+          "law_enforcement": [
+            "investigate",
+            "recon",
+            "streetwise",
+            "stealth",
+            "melee",
+            "advocate"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Recruta",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "Cabo",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "streetwise",
+                "level": 1,
+                "assignment": "law_enforcement"
+              },
+              {
+                "type": "skill",
+                "id": "deception",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "deception",
+                "level": 1,
+                "assignment": "intelligence"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Sargento",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "investigate",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "investigate",
+                "level": 1,
+                "assignment": "intelligence"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "Detetive",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "investigate",
+                "level": 1,
+                "assignment": "law_enforcement"
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "Tenente / Agente Especial",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "admin",
+                "level": 1,
+                "assignment": "law_enforcement"
+              },
+              {
+                "type": "skill",
+                "id": "gunCombat",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "gunCombat",
+                "level": 1,
+                "assignment": "intelligence"
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "Chefe / Diretor Assistente",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "Comissário / Diretor",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1,
+                "assignment": "law_enforcement"
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          1000,
+          2000,
+          5000,
+          7500,
+          10000,
+          25000,
+          50000
+        ],
+        "benefits": [
+          "Equipment:Scientific",
+          "int",
+          "ShipShare:1",
+          "Equipment:Weapon",
+          "Equipment:Implant",
+          "Equipment:Implant",
+          "TASMembership"
+        ]
+      },
+      "mishaps": {
+        "1": "Severely Injured.",
+        "2": "Deal: Refuse - gain Enemy + skill level; Accept - leave",
+        "3": "Investigate fails: Advocate 8+ to keep benefits",
+        "4": "Secret: gain Enemy + Deception 1",
+        "5": "Mixed life: roll Injury for Ally/Family",
+        "6": "Injured."
+      },
+      "events": {
+        "2": "Desastre Operacional.",
+        "3": "Operação de Risco.",
+        "4": "Condecoração.",
+        "5": "Rede de Informantes.",
+        "6": "Especialização Tática.",
+        "7": "Evento de Vida.",
+        "8": "Infiltração Profunda.",
+        "9": "Distinção Operacional.",
+        "10": "Treinamento Motorizado.",
+        "11": "Parceria com Sênior.",
+        "12": "Desmantelamento de Conspiração."
+      }
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "namePt": "Batedor",
+      "qualification": {
+        "attribute": "int",
+        "target": 5
+      },
+      "assignments": [
+        {
+          "id": "exploration",
+          "namePt": "Explorador",
+          "survival": {
+            "attribute": "end",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 7
+          }
+        },
+        {
+          "id": "survey",
+          "namePt": "Inspetor",
+          "survival": {
+            "attribute": "end",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 8
+          }
+        },
+        {
+          "id": "courier",
+          "namePt": "Mensageiro",
+          "survival": {
+            "attribute": "end",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 9
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "jackOfAllTrades"
+        ],
+        "service": [
+          "pilot",
+          "survival",
+          "mechanic",
+          "astrogation",
+          "vaccSuit",
+          "gunCombat"
+        ],
+        "advanced": [
+          "medic",
+          "language",
+          "seafarer",
+          "explosives",
+          "science",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "exploration": [
+            "electronics",
+            "pilot",
+            "engineer",
+            "science",
+            "stealth",
+            "recon"
+          ],
+          "survey": [
+            "electronics",
+            "persuade",
+            "pilot",
+            "navigation",
+            "diplomat",
+            "streetwise"
+          ],
+          "courier": [
+            "electronics",
+            "flyer",
+            "pilot",
+            "engineer",
+            "athletics",
+            "astrogation"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "Batedor",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "vaccSuit",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "Batedor Sênior",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "pilot",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "",
+            "bonus": []
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          20000,
+          20000,
+          30000,
+          30000,
+          50000,
+          50000,
+          50000
+        ],
+        "benefits": [
+          "ShipShare:1",
+          "int",
+          "edu",
+          "Equipment:Weapon",
+          "Equipment:Weapon",
+          "Ship:ScoutShip",
+          "Ship:ScoutShip"
+        ]
+      },
+      "mishaps": {
+        "1": "Severely Injured.",
+        "2": "Fadiga do Vazio.",
+        "3": "Falha Crítica de Motor.",
+        "4": "Incidente de Primeiro Contato.",
+        "5": "Anomalia Espacial.",
+        "6": "Ferido."
+      },
+      "events": {
+        "2": "Desastre de Exploração.",
+        "3": "Emboscada Hostil.",
+        "4": "Levantamento Alienígena.",
+        "5": "Mapeamento Exemplar.",
+        "6": "Maratona de Saltos.",
+        "7": "Evento de Vida.",
+        "8": "Intercâmbio Xenológico.",
+        "9": "Primeiros Socorros em Desastre.",
+        "10": "Vanguarda do Espaço Cartografado.",
+        "11": "Correio Classe-X.",
+        "12": "Descoberta Histórica."
+      }
+    },
+    {
+      "id": "citizen",
+      "name": "Citizen",
+      "namePt": "Cidadão",
+      "qualification": {
+        "attribute": "edu",
+        "target": 5
+      },
+      "assignments": [
+        {
+          "id": "colonist",
+          "namePt": "Colono",
+          "survival": {
+            "attribute": "int",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "end",
+            "target": 5
+          }
+        },
+        {
+          "id": "corporate",
+          "namePt": "Executivo",
+          "survival": {
+            "attribute": "soc",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        },
+        {
+          "id": "worker",
+          "namePt": "Trabalhador",
+          "survival": {
+            "attribute": "end",
+            "target": 4
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 8
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "soc"
+        ],
+        "service": [
+          "drive",
+          "science",
+          "profession",
+          "electronics",
+          "art",
+          "carouse"
+        ],
+        "advanced": [
+          "advocate",
+          "diplomat",
+          "medic",
+          "investigate",
+          "admin",
+          "science"
+        ],
+        "specialist": {
+          "colonist": [
+            "animals",
+            "athletics",
+            "jackOfAllTrades",
+            "drive",
+            "survival",
+            "recon"
+          ],
+          "corporate": [
+            "advocate",
+            "jackOfAllTrades",
+            "broker",
+            "electronics",
+            "diplomat",
+            "leadership"
+          ],
+          "worker": [
+            "drive",
+            "electronics",
+            "engineer",
+            "profession",
+            "science",
+            "science"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 2,
+            "title": "Gerente / Técnico",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "admin",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "profession",
+                "level": 1,
+                "assignment": "worker"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 4,
+            "title": "Gerente Sênior / Artesão",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "advocate",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "mechanic",
+                "level": 1,
+                "assignment": "worker"
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "Diretor / Técnico Mestre",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1,
+                "assignment": "corporate"
+              },
+              {
+                "type": "skill",
+                "id": "engineer",
+                "level": 1,
+                "assignment": "worker"
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          1000,
+          5000,
+          10000,
+          10000,
+          10000,
+          50000,
+          100000
+        ],
+        "benefits": [
+          "ShipShare:1",
+          "Ally:1",
+          "int",
+          "Equipment:Weapon",
+          "edu",
+          "ShipShare:2",
+          "TASMembership"
+        ]
+      },
+      "mishaps": {
+        "1": "Severely Injured.",
+        "2": "Guerra de Facções/Sindicatos.",
+        "3": "Colapso Mercantil.",
+        "4": "Auditoria Planetária.",
+        "5": "Insurreição Planetária.",
+        "6": "Ferido."
+      },
+      "events": {
+        "2": "Desastre Financeiro.",
+        "3": "Levante Político.",
+        "4": "Especialista em Frota.",
+        "5": "Prosperidade Corporativa.",
+        "6": "Certificação Técnica.",
+        "7": "Evento de Vida.",
+        "8": "Informação Privilegiada.",
+        "9": "Inovação de Processo.",
+        "10": "Transição para Dados.",
+        "11": "Patrocínio Executivo.",
+        "12": "Aquisição Hostil."
+      }
+    },
+    {
+      "id": "drifter",
+      "name": "Drifter",
+      "namePt": "Errante",
+      "qualification": {
+        "attribute": "none",
+        "target": 0
+      },
+      "assignments": [
+        {
+          "id": "wanderer",
+          "namePt": "Andarilho",
+          "survival": {
+            "attribute": "end",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 7
+          }
+        },
+        {
+          "id": "barbarian",
+          "namePt": "Bárbaro",
+          "survival": {
+            "attribute": "end",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "str",
+            "target": 7
+          }
+        },
+        {
+          "id": "scavenger",
+          "namePt": "Sucateiro",
+          "survival": {
+            "attribute": "dex",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "end",
+            "target": 7
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "jackOfAllTrades"
+        ],
+        "service": [
+          "athletics",
+          "melee",
+          "recon",
+          "streetwise",
+          "stealth",
+          "survival"
+        ],
+        "advanced": [
+          "medic",
+          "navigation",
+          "engineer",
+          "pilot",
+          "science",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "wanderer": [
+            "drive",
+            "deception",
+            "recon",
+            "stealth",
+            "streetwise",
+            "survival"
+          ],
+          "barbarian": [
+            "animals",
+            "carouse",
+            "melee",
+            "stealth",
+            "seafarer",
+            "survival"
+          ],
+          "scavenger": [
+            "pilot",
+            "mechanic",
+            "astrogation",
+            "vaccSuit",
+            "profession",
+            "gunCombat"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "survival",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "melee",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "leadership",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "",
+            "bonus": []
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          0,
+          0,
+          1000,
+          2000,
+          3000,
+          4000,
+          8000
+        ],
+        "benefits": [
+          "Contact:1",
+          "Equipment:Weapon",
+          "Ally:1",
+          "Equipment:Weapon",
+          "edu",
+          "ShipShare:1",
+          "ShipShare:2"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "army",
+      "name": "Army",
+      "namePt": "Exército",
+      "qualification": {
+        "attribute": "end",
+        "target": 5
+      },
+      "assignments": [
+        {
+          "id": "cavalry",
+          "namePt": "Cavalaria",
+          "survival": {
+            "attribute": "dex",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 5
+          }
+        },
+        {
+          "id": "infantry",
+          "namePt": "Infantaria",
+          "survival": {
+            "attribute": "str",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 6
+          }
+        },
+        {
+          "id": "support",
+          "namePt": "Suporte",
+          "survival": {
+            "attribute": "end",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 7
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "gambler",
+          "edu",
+          "melee"
+        ],
+        "service": [
+          "drive",
+          "athletics",
+          "gunCombat",
+          "recon",
+          "melee",
+          "heavyWeapons"
+        ],
+        "advanced": [
+          "medic",
+          "tactics",
+          "electronics",
+          "navigation",
+          "engineer",
+          "explosives"
+        ],
+        "specialist": {
+          "cavalry": [
+            "mechanic",
+            "drive",
+            "flyer",
+            "recon",
+            "heavyWeapons",
+            "electronics"
+          ],
+          "infantry": [
+            "gunCombat",
+            "melee",
+            "heavyWeapons",
+            "stealth",
+            "athletics",
+            "recon"
+          ],
+          "support": [
+            "mechanic",
+            "drive",
+            "profession",
+            "explosives",
+            "electronics",
+            "medic"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Soldado",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "gunCombat",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 1,
+            "title": "Anspeçada",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "recon",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Cabo",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "2º Sargento",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "leadership",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "1º Sargento",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "Sargento de Artilharia",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "Sargento-mor",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          2000,
+          5000,
+          10000,
+          10000,
+          10000,
+          20000,
+          30000
+        ],
+        "benefits": [
+          "Equipment:Weapon",
+          "Equipment:Armor",
+          "int",
+          "edu",
+          "Equipment:Weapon",
+          "Equipment:Armor",
+          "soc"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "marine",
+      "name": "Marine",
+      "namePt": "Fuzileiro",
+      "qualification": {
+        "attribute": "end",
+        "target": 6
+      },
+      "assignments": [
+        {
+          "id": "support",
+          "namePt": "Apoio",
+          "survival": {
+            "attribute": "end",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 7
+          }
+        },
+        {
+          "id": "star_marine",
+          "namePt": "Fuzileiro Estelar",
+          "survival": {
+            "attribute": "end",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 6
+          }
+        },
+        {
+          "id": "ground_assault",
+          "namePt": "Tropa Terrestre",
+          "survival": {
+            "attribute": "end",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 5
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "gambler",
+          "athletics",
+          "melee"
+        ],
+        "service": [
+          "athletics",
+          "vaccSuit",
+          "tactics",
+          "gunCombat",
+          "melee",
+          "heavyWeapons"
+        ],
+        "advanced": [
+          "medic",
+          "tactics",
+          "electronics",
+          "navigation",
+          "engineer",
+          "explosives"
+        ],
+        "specialist": {
+          "support": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "star_marine": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "ground_assault": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Fuzileiro",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "gunCombat",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 1,
+            "title": "Anspeçada",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "melee",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Cabo",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "Segundo-sargento",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "leadership",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "Primeiro-sargento",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "Sargento de Artilharia",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "end",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "Sargento-mor",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          2000,
+          5000,
+          5000,
+          10000,
+          20000,
+          30000,
+          40000
+        ],
+        "benefits": [
+          "Equipment:Armor",
+          "int",
+          "edu",
+          "Equipment:Weapon",
+          "TASMembership",
+          "Equipment:Armor",
+          "soc"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "namePt": "Marinha",
+      "qualification": {
+        "attribute": "int",
+        "target": 6
+      },
+      "assignments": [
+        {
+          "id": "engineering",
+          "namePt": "Engenheiro/Artilheiro",
+          "survival": {
+            "attribute": "int",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 6
+          }
+        },
+        {
+          "id": "flight",
+          "namePt": "Piloto",
+          "survival": {
+            "attribute": "dex",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 5
+          }
+        },
+        {
+          "id": "line_crew",
+          "namePt": "Tripulação de Linha",
+          "survival": {
+            "attribute": "int",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 7
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "carouse"
+        ],
+        "service": [
+          "pilot",
+          "vaccSuit",
+          "mechanic",
+          "electronics",
+          "gunCombat",
+          "gunner"
+        ],
+        "advanced": [
+          "medic",
+          "astrogation",
+          "engineer",
+          "tactics",
+          "electronics",
+          "admin"
+        ],
+        "specialist": {
+          "engineering": [
+            "engineer",
+            "mechanic",
+            "electronics",
+            "engineer",
+            "gunner",
+            "flyer"
+          ],
+          "flight": [
+            "pilot",
+            "flyer",
+            "gunner",
+            "pilot",
+            "astrogation",
+            "electronics"
+          ],
+          "line_crew": [
+            "electronics",
+            "mechanic",
+            "gunCombat",
+            "flyer",
+            "melee",
+            "vaccSuit"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Marinheiro",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "Cabo",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "mechanic",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "3º Sargento",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "vaccSuit",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "2º Sargento",
+            "bonus": []
+          },
+          {
+            "rank": 4,
+            "title": "1º Sargento",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "end",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "Suboficial",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "Capitão Tenente",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          1000,
+          5000,
+          5000,
+          10000,
+          20000,
+          30000,
+          40000
+        ],
+        "benefits": [
+          "TASMembership",
+          "int",
+          "edu",
+          "Equipment:Weapon",
+          "ShipShare:1",
+          "Equipment:Armor",
+          "soc"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "merchant",
+      "name": "Merchant",
+      "namePt": "Mercador",
+      "qualification": {
+        "attribute": "int",
+        "target": 4
+      },
+      "assignments": [
+        {
+          "id": "free_trader",
+          "namePt": "Independente",
+          "survival": {
+            "attribute": "edu",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 7
+          }
+        },
+        {
+          "id": "broker",
+          "namePt": "Intermediário",
+          "survival": {
+            "attribute": "dex",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        },
+        {
+          "id": "merchant_marine",
+          "namePt": "Marinha Mercante",
+          "survival": {
+            "attribute": "edu",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 7
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "jackOfAllTrades"
+        ],
+        "service": [
+          "drive",
+          "mechanic",
+          "electronics",
+          "navigation",
+          "broker",
+          "persuade"
+        ],
+        "advanced": [
+          "medic",
+          "navigation",
+          "engineer",
+          "pilot",
+          "science",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "free_trader": [
+            "pilot",
+            "vaccSuit",
+            "deception",
+            "mechanic",
+            "streetwise",
+            "gunner"
+          ],
+          "broker": [
+            "admin",
+            "advocate",
+            "broker",
+            "streetwise",
+            "deception",
+            "persuade"
+          ],
+          "merchant_marine": [
+            "pilot",
+            "vaccSuit",
+            "athletics",
+            "mechanic",
+            "engineer",
+            "electronics"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Tripulante",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "Tripulante Sênior",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "mechanic",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "4º Oficial",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "3º Oficial",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "persuade",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "2º Oficial",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "1º Oficial",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "Capitão",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          1000,
+          5000,
+          10000,
+          20000,
+          20000,
+          40000,
+          40000
+        ],
+        "benefits": [
+          "Equipment:Blade",
+          "int",
+          "edu",
+          "Equipment:Weapon",
+          "ShipShare:1",
+          "Ship:FreeTrader",
+          "Ship:FreeTrader"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "noble",
+      "name": "Noble",
+      "namePt": "Nobre",
+      "qualification": {
+        "attribute": "soc",
+        "target": 10
+      },
+      "assignments": [
+        {
+          "id": "administrator",
+          "namePt": "Administrador",
+          "survival": {
+            "attribute": "int",
+            "target": 4
+          },
+          "advancement": {
+            "attribute": "edu",
+            "target": 6
+          }
+        },
+        {
+          "id": "diplomat",
+          "namePt": "Diplomata",
+          "survival": {
+            "attribute": "int",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "soc",
+            "target": 7
+          }
+        },
+        {
+          "id": "dilettante",
+          "namePt": "Diletante",
+          "survival": {
+            "attribute": "soc",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 7
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "soc"
+        ],
+        "service": [
+          "art",
+          "carouse",
+          "diplomat",
+          "broker",
+          "persuade",
+          "leadership"
+        ],
+        "advanced": [
+          "advocate",
+          "diplomat",
+          "admin",
+          "investigate",
+          "carouse",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "administrator": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "diplomat": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "dilettante": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "admin",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "advocate",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "leadership",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          10000,
+          10000,
+          50000,
+          50000,
+          100000,
+          100000,
+          200000
+        ],
+        "benefits": [
+          "ShipShare:1",
+          "ShipShare:2",
+          "Equipment:Blade",
+          "soc",
+          "TASMembership",
+          "Ship:Yacht",
+          "Ship:Yacht"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "entertainer",
+      "name": "Entertainer",
+      "namePt": "Personalidade",
+      "qualification": {
+        "attribute": "dex",
+        "target": 5
+      },
+      "assignments": [
+        {
+          "id": "performer",
+          "namePt": "Artista de Performance",
+          "survival": {
+            "attribute": "int",
+            "target": 5
+          },
+          "advancement": {
+            "attribute": "dex",
+            "target": 7
+          }
+        },
+        {
+          "id": "artist",
+          "namePt": "Criativo",
+          "survival": {
+            "attribute": "soc",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        },
+        {
+          "id": "journalist",
+          "namePt": "Jornalista",
+          "survival": {
+            "attribute": "edu",
+            "target": 7
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 5
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "soc"
+        ],
+        "service": [
+          "art",
+          "carouse",
+          "streetwise",
+          "diplomat",
+          "persuade",
+          "stealth"
+        ],
+        "advanced": [
+          "advocate",
+          "diplomat",
+          "medic",
+          "investigate",
+          "admin",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "performer": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "artist": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ],
+          "journalist": [
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__",
+            "__TODO__"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "dex",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "str",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "",
+            "bonus": []
+          },
+          {
+            "rank": 6,
+            "title": "",
+            "bonus": [
+              {
+                "type": "attribute",
+                "id": "soc",
+                "level": 1
+              }
+            ]
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          0,
+          0,
+          10000,
+          10000,
+          40000,
+          40000,
+          80000
+        ],
+        "benefits": [
+          "Contact:1",
+          "soc",
+          "Contact:1",
+          "soc",
+          "int",
+          "ShipShare:2",
+          "soc"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "namePt": "Vigarista",
+      "qualification": {
+        "attribute": "dex",
+        "target": 6
+      },
+      "assignments": [
+        {
+          "id": "enforcer",
+          "namePt": "Capanga",
+          "survival": {
+            "attribute": "end",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "str",
+            "target": 6
+          }
+        },
+        {
+          "id": "thief",
+          "namePt": "Ladrão",
+          "survival": {
+            "attribute": "int",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "dex",
+            "target": 6
+          }
+        },
+        {
+          "id": "pirate",
+          "namePt": "Pirata",
+          "survival": {
+            "attribute": "dex",
+            "target": 6
+          },
+          "advancement": {
+            "attribute": "int",
+            "target": 6
+          }
+        }
+      ],
+      "skillTables": {
+        "personal": [
+          "str",
+          "dex",
+          "end",
+          "int",
+          "edu",
+          "dex"
+        ],
+        "service": [
+          "deception",
+          "recon",
+          "streetwise",
+          "stealth",
+          "melee",
+          "gunCombat"
+        ],
+        "advanced": [
+          "medic",
+          "navigation",
+          "engineer",
+          "pilot",
+          "science",
+          "jackOfAllTrades"
+        ],
+        "specialist": {
+          "enforcer": [
+            "gunCombat",
+            "melee",
+            "streetwise",
+            "persuade",
+            "athletics",
+            "drive"
+          ],
+          "thief": [
+            "stealth",
+            "electronics",
+            "recon",
+            "streetwise",
+            "deception",
+            "athletics"
+          ],
+          "pirate": [
+            "pilot",
+            "astrogation",
+            "gunner",
+            "engineer",
+            "vaccSuit",
+            "melee"
+          ]
+        }
+      },
+      "ranks": {
+        "enlisted": [
+          {
+            "rank": 0,
+            "title": "Lacaio",
+            "bonus": []
+          },
+          {
+            "rank": 1,
+            "title": "Seguidor",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "stealth",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Cabo",
+            "bonus": []
+          },
+          {
+            "rank": 3,
+            "title": "Sargento",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "streetwise",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "Tenente",
+            "bonus": []
+          },
+          {
+            "rank": 5,
+            "title": "Líder",
+            "bonus": [
+              {
+                "type": "skill",
+                "id": "recon",
+                "level": 1
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "Capitão",
+            "bonus": []
+          }
+        ]
+      },
+      "musteringOut": {
+        "cash": [
+          0,
+          0,
+          10000,
+          10000,
+          50000,
+          100000,
+          100000
+        ],
+        "benefits": [
+          "ShipShare:1",
+          "Equipment:Weapon",
+          "int",
+          "ShipShare:1d6",
+          "Equipment:Armor",
+          "dex",
+          "ShipShare:2d6"
+        ]
+      },
+      "mishaps": {
+        "1": "__TODO__",
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__"
+      },
+      "events": {
+        "2": "__TODO__",
+        "3": "__TODO__",
+        "4": "__TODO__",
+        "5": "__TODO__",
+        "6": "__TODO__",
+        "7": "Evento de Vida.",
+        "8": "__TODO__",
+        "9": "__TODO__",
+        "10": "__TODO__",
+        "11": "__TODO__",
+        "12": "__TODO__"
+      }
+    }
+  ]
+}

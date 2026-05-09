@@ -1,0 +1,26 @@
+/* Typography styles */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+  color: var(--color-accent);
+}
+
+h1 { font-size: var(--text-3xl); margin-bottom: var(--space-xl); }
+h2 { font-size: var(--text-2xl); margin-bottom: var(--space-lg); }
+h3 { font-size: var(--text-xl); margin-bottom: var(--space-md); }
+h4 { font-size: var(--text-lg); margin-bottom: var(--space-sm); }
+h5, h6 { font-size: var(--text-base); margin-bottom: var(--space-xs); }
+
+p {
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}

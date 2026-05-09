@@ -1,0 +1,158 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Character {
+  id             String   @id @default(cuid())
+  name           String
+  species        String   @default("Humano")
+  gender         String?
+  age            Int      @default(18)
+  homeworld      String?
+  homeworldTrade String   @default("") // comma-separated trade codes
+
+  // Base attributes (permanent)
+  str Int @default(0)
+  dex Int @default(0)
+  end Int @default(0)
+  int Int @default(0)
+  edu Int @default(0)
+  soc Int @default(0)
+  psi Int?
+
+  // Current attributes (combat/session — may differ from base due to damage)
+  currentStr Int?
+  currentDex Int?
+  currentEnd Int?
+  currentInt Int?
+  currentEdu Int?
+  currentSoc Int?
+
+  // Finances
+  credits    Int @default(0)
+  debt       Int @default(0)
+  shipShares Int @default(0)
+  pension    Int @default(0)
+
+  // Creation state machine
+  status    String @default("CREATING") // CREATING | READY | PLAYING
+  stepState String @default("{}") // JSON: current wizard step + temp data
+
+  // Flags
+  draftUsed           Boolean @default(false)
+  cashRollsUsed       Int     @default(0)
+  connectionsUsed     Int     @default(0)
+  totalTerms          Int     @default(0)
+  universityCompleted Boolean @default(false)
+  academyCompleted    Boolean @default(false)
+  hasCommission       Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  terms     CharacterTerm[]
+  skills    CharacterSkill[]
+  contacts  CharacterContact[]
+  equipment CharacterEquipment[]
+  notes     CharacterNote[]
+}
+
+model CharacterTerm {
+  id           String  @id @default(cuid())
+  characterId  String
+  termNumber   Int
+  careerId     String
+  careerNamePt String
+  assignmentId String?
+  assignmentNamePt String?
+
+  // Progression
+  rankEnlisted Int     @default(0)
+  rankOfficer  Int?
+  commissioned Boolean @default(false)
+
+  // Results
+  survived     Boolean @default(true)
+  eventRoll    Int?
+  eventResult  String? // JSON description
+  mishapRoll   Int?
+  mishapResult String?
+  advancementRoll Int?
+  advancementSuccess Boolean?
+
+  // Flags
+  drafted      Boolean @default(false)
+  isDrifter    Boolean @default(false)
+
+  // Deltas applied this term
+  skillsGained     String @default("[]") // JSON array
+  attributeChanges String @default("{}") // JSON object
+  agingEffects     String @default("{}") // JSON object
+
+  character Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@index([characterId])
+}
+
+model CharacterSkill {
+  id          String  @id @default(cuid())
+  characterId String
+  skillId     String
+  skillNamePt String
+  specialty   String?
+  level       Int     @default(0)
+
+  character Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@unique([characterId, skillId, specialty])
+  @@index([characterId])
+}
+
+model CharacterContact {
+  id          String  @id @default(cuid())
+  characterId String
+  type        String // ALLY | CONTACT | RIVAL | ENEMY
+  name        String  @default("")
+  description String  @default("")
+  origin      String  @default("") // e.g. "Termo 2 - Agente - Evento 5"
+
+  character Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@index([characterId])
+}
+
+model CharacterEquipment {
+  id          String  @id @default(cuid())
+  characterId String
+  name        String
+  type        String // WEAPON | ARMOR | GEAR | AUGMENTATION
+  tl          Int?
+  protection  Int?
+  rad         Int?
+  damage      String?
+  magazine    Int?
+  traits      String? // comma-separated
+  cost        Int?
+  notes       String?
+
+  character Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@index([characterId])
+}
+
+model CharacterNote {
+  id          String  @id @default(cuid())
+  characterId String
+  section     String  @default("general") // general | history | combat | psi
+  content     String
+
+  character Character @relation(fields: [characterId], references: [id], onDelete: Cascade)
+
+  @@index([characterId])
+}

@@ -1,0 +1,8 @@
+app.rar
+node_modules/
+.next/
+*.db
+*.rar
+*.zip
+*.pdf
+# Ignorar arquivos grandes ou binários desnecessários
